@@ -254,6 +254,8 @@ subquestion: |
 
 continue button field: show_efile_resp
 continue button label: Back to download screen
+validation code: |
+  set_progress(100)
 ---
 ############
 ## Housing case search
